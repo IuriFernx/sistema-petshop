@@ -11,18 +11,13 @@ Aplicação desktop em Java (Swing) com banco de dados PostgreSQL. Projeto acad�
 - Relatórios de vendas e de responsáveis (JasperReports)
 
 ## Tecnologias
-Java 8, Swing, JDBC, PostgreSQL, JasperReports 5.6.0 e NetBeans.
 
-## Estrutura
-    src/br/com/prova_1/
-      VIEW/   telas
-      CTR/    controladores
-      DAO/    acesso ao banco
-      dto/    objetos de dados
-      rels/   relatórios
-    src/imagens/   ícones e imagens
-    database/      script do banco
-    lib/           bibliotecas (.jar)
+![Java](https://img.shields.io/badge/Java_8-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Swing](https://img.shields.io/badge/Swing-5382A1?style=for-the-badge)
+![JDBC](https://img.shields.io/badge/JDBC-007396?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![JasperReports](https://img.shields.io/badge/JasperReports_5.6.0-C8102E?style=for-the-badge)
+![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
 
 ## Como executar
 1. Instale o JDK 8, o NetBeans e o PostgreSQL.
