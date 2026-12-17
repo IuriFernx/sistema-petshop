@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="cafe3b76-7152-4659-9ff5-83c4a5710545">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[SELECT r.id_dono, r.nome_dono, a.id_animal
+FROM cadastroResponsavel r, cadastroanimal a
+WHERE r.id_dono = a.id_dono]]>
+	</queryString>
+	<field name="id_dono" class="java.lang.Integer"/>
+	<field name="nome_dono" class="java.lang.String"/>
+	<field name="id_animal" class="java.lang.Integer"/>
+	<group name="nome_prod">
+		<groupExpression><![CDATA[$F{nome_dono}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="83" splitType="Stretch">
+			<staticText>
+				<reportElement x="125" y="34" width="337" height="29" forecolor="#CC00FF" uuid="97ec601f-a215-476d-8c6d-458952cd65aa"/>
+				<textElement>
+					<font fontName="Eras Demi ITC" size="24" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Relatório de Responsáveis]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="5" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="4" splitType="Stretch"/>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<textField>
+				<reportElement x="52" y="27" width="100" height="20" uuid="8bc76a53-147a-4936-adb3-1255b67ea004"/>
+				<textElement>
+					<font fontName="Arial" size="15"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{id_dono}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="0" y="54" width="555" height="1" forecolor="#CC00FF" uuid="ded95028-6e4b-4e88-8e51-d1dd18e25a2b"/>
+			</line>
+			<staticText>
+				<reportElement x="10" y="27" width="32" height="32" forecolor="#CC00FF" uuid="e0ea827b-43e7-4bfa-9b22-9f9972f2d756"/>
+				<box topPadding="2" leftPadding="2" bottomPadding="2" rightPadding="2">
+					<pen lineStyle="Double"/>
+					<topPen lineStyle="Double"/>
+					<leftPen lineStyle="Double"/>
+					<bottomPen lineStyle="Double"/>
+					<rightPen lineStyle="Double"/>
+				</box>
+				<textElement>
+					<font fontName="Arial" size="15" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="179" y="15" width="87" height="32" forecolor="#CC00FF" backcolor="#CC00CC" uuid="57d449da-abfc-45c1-b18a-4665975eff93"/>
+				<textElement>
+					<font fontName="Arial" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nome do Responsável :]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="266" y="27" width="135" height="20" uuid="eae696ff-10c7-44d2-8844-e2eb1a05412b"/>
+				<textElement>
+					<font fontName="Arial" size="15"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nome_dono}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="382" y="10" width="57" height="37" forecolor="#CC00FF" uuid="0f8dde1f-23ed-4575-93a8-c8b423fc027f"/>
+				<textElement>
+					<font fontName="Arial" size="15" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID do Animal:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="439" y="27" width="100" height="20" uuid="6935be47-ed37-499a-9d46-9f8c070ed1d0"/>
+				<textElement>
+					<font fontName="Arial" size="15"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{id_animal}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="48" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

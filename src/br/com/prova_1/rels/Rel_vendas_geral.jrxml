@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="95f6782a-308c-4e53-8331-21590a669f5a">
+	<property name="ireport.zoom" value="1.2100000000000006"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[SELECT id_venda, dat_venda, val_venda, id_dono
+FROM vendas;]]>
+	</queryString>
+	<field name="id_venda" class="java.lang.Integer"/>
+	<field name="dat_venda" class="java.sql.Date"/>
+	<field name="val_venda" class="java.lang.Double"/>
+	<field name="id_dono" class="java.lang.Integer"/>
+	<group name="id_venda">
+		<groupExpression><![CDATA[$F{id_venda}]]></groupExpression>
+	</group>
+	<group name="id_produto">
+		<groupExpression><![CDATA[]]></groupExpression>
+	</group>
+	<group name="val_venda">
+		<groupExpression><![CDATA[$F{val_venda}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<staticText>
+				<reportElement x="93" y="16" width="427" height="47" forecolor="#C49ED7" uuid="0ec5b887-bd78-4b6b-8cfd-b5e52b0b1e55"/>
+				<textElement textAlignment="Justified">
+					<font fontName="Eras Demi ITC" size="36" isBold="true" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+				</textElement>
+				<text><![CDATA[Relatório de Vendas]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="16" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="19" splitType="Stretch"/>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<staticText>
+				<reportElement x="76" y="7" width="129" height="47" forecolor="#C49ED7" uuid="761a7f96-83da-4b1f-bccf-3d6278635983"/>
+				<textElement>
+					<font fontName="Eras Demi ITC" size="18"/>
+				</textElement>
+				<text><![CDATA[ID Venda:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="27" y="54" width="200" height="49" forecolor="#C49ED7" uuid="1124d721-9ca3-4f5a-ba1f-ef065c7d8734"/>
+				<textElement>
+					<font fontName="Eras Demi ITC" size="18"/>
+				</textElement>
+				<text><![CDATA[Valor da venda:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="305" y="54" width="152" height="49" forecolor="#C49ED7" uuid="64942f0a-3302-4914-a95c-d215b7daa74c"/>
+				<textElement>
+					<font fontName="Eras Demi ITC" size="18"/>
+				</textElement>
+				<text><![CDATA[Data da venda:]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="181" y="7" width="100" height="20" uuid="b94c120a-f810-455b-b173-29f45cb17bad"/>
+				<textElement>
+					<font fontName="Arial" size="15"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{id_venda}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="181" y="54" width="100" height="20" uuid="30110063-636d-4670-98a1-05a360192eab"/>
+				<textElement>
+					<font fontName="Arial" size="15"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{val_venda}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="281" y="7" width="176" height="30" forecolor="#C49ED7" uuid="22159c36-5793-4d3e-8f07-9211ae7683cd"/>
+				<textElement>
+					<font fontName="Eras Demi ITC" size="18"/>
+				</textElement>
+				<text><![CDATA[ID do Comprador:]]></text>
+			</staticText>
+			<textField pattern="dd/MM/yyyy">
+				<reportElement x="455" y="54" width="100" height="20" uuid="1a1336c1-ea78-4422-82ca-77a5a4f6a982"/>
+				<textElement>
+					<font fontName="Arial" size="15"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{dat_venda}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="0" y="85" width="555" height="1" forecolor="#C49ED7" uuid="d72facb3-a7c8-46dc-b043-f08aa54ea78c"/>
+			</line>
+			<textField>
+				<reportElement x="455" y="7" width="100" height="20" uuid="dfe931f8-5145-4d14-b96f-66bf521eab05"/>
+				<textElement>
+					<font fontName="Arial" size="15"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{id_dono}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
