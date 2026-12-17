@@ -29,6 +29,19 @@ Aplicação desktop em Java (Swing) com banco de dados PostgreSQL. Projeto acad�
 
 ### Primeiro usuário
 
+Execute o comando abaixo no banco de dados PostgreSQL para criar o primeiro usuário administrador:
+
+```sql
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
+
 INSERT INTO funcionario (nome_fun, cpf_fun, login_fun, senha_fun, tipo_fun)
 VALUES ('ADMIN', '00000000000', 'admin', crypt('admin123', gen_salt('bf', 8)), 'ADMINISTRADOR');
+```
+
+**Dados de acesso do administrador:**
+
+- **Login:** `admin`
+- **Senha:** `admin123`
+- **Tipo:** `ADMINISTRADOR`
+
+**Observação:** A extensão `pgcrypto` é necessária para gerar a senha criptografada. Altere a senha padrão após o primeiro acesso.
