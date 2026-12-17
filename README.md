@@ -3,12 +3,13 @@
 Aplicação desktop em Java (Swing) com banco de dados PostgreSQL. Projeto acadêmico.
 
 ## Funcionalidades
-- Login de funcionários, com senha criptografada no banco
-- Cadastro de funcionários
-- Cadastro de responsáveis e animais
-- Cadastro de produtos
-- Registro de vendas
-- Relatórios de vendas e de responsáveis (JasperReports)
+
+- 🔐 Login de funcionários, com senha criptografada no banco
+- 👨‍💼 Cadastro de funcionários
+- 🐾 Cadastro de responsáveis e animais
+- 📦 Cadastro de produtos
+- 🛒 Registro de vendas
+- 📊 Relatórios de vendas e de responsáveis (JasperReports)
 
 ## Tecnologias
 
