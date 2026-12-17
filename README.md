@@ -28,6 +28,7 @@ Aplicação desktop em Java (Swing) com banco de dados PostgreSQL. Projeto acad�
 5. Abra o projeto no NetBeans e use *Clean and Build* e *Run*.
 
 ### Primeiro usuário
-    CREATE EXTENSION IF NOT EXISTS pgcrypto;
-    INSERT INTO funcionario (nome_fun, cpf_fun, login_fun, senha_fun, tipo_fun)
-    VALUES ('ADMIN', '00000000000', 'admin', crypt('troque-esta-senha', gen_salt('bf', 8)), 'ADMINISTRADOR');
+
+CREATE EXTENSION IF NOT EXISTS pgcrypto;
+INSERT INTO funcionario (nome_fun, cpf_fun, login_fun, senha_fun, tipo_fun)
+VALUES ('ADMIN', '00000000000', 'admin', crypt('admin123', gen_salt('bf', 8)), 'ADMINISTRADOR');
