@@ -1,4 +1,4 @@
-# Sistema Pet Shop - Pet Lovers
+
 
 Aplicação desktop em Java (Swing) com banco de dados PostgreSQL. Projeto acadêmico.
 
